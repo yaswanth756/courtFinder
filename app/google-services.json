@@ -7,12 +7,20 @@
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:482364457186:android:2329f7f0e6cfb75a4f5ebb",
+        "mobilesdk_app_id": "1:482364457186:android:10a53bd314d46f8f4f5ebb",
         "android_client_info": {
-          "package_name": "com.yaswanth756.courtfinder"
+          "package_name": "com.yaswanth.courtfinder"
         }
       },
       "oauth_client": [
+        {
+          "client_id": "482364457186-65p9d5rq4fk6q41bc318qp2b3ci0fg86.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.yaswanth.courtfinder",
+            "certificate_hash": "7f222164d2d45137cc8e8f8c1ea05ba721414e2f"
+          }
+        },
         {
           "client_id": "482364457186-ctf05dl4jtp0dbsqh0lj3oid0fvedqp4.apps.googleusercontent.com",
           "client_type": 3

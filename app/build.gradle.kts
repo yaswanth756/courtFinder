@@ -117,7 +117,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.yaswanth756.courtfinder"
+        applicationId = "com.yaswanth.courtfinder"
         minSdk = 24
         targetSdk = 37
         versionCode = 1
