@@ -21,7 +21,6 @@ abstract class ValidatePlayStoreBundleConfiguration : DefaultTask() {
         val missing = buildList {
             if (!apiBaseUrlInput.get().startsWith("https://")) add("API_BASE_URL (must use HTTPS)")
             if (googleWebClientIdInput.get().isBlank()) add("GOOGLE_WEB_CLIENT_ID")
-            if (mapsApiKeyInput.get().isBlank()) add("MAPS_API_KEY")
             if (!privacyPolicyUrlInput.get().startsWith("https://")) add("PRIVACY_POLICY_URL (must use HTTPS)")
             if (signingValuesInput.get().any(String::isBlank)) add("all UPLOAD_* signing properties")
             if (!releaseReadyInput.get().equals("true", ignoreCase = true)) {

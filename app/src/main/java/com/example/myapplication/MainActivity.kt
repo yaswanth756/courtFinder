@@ -38,7 +38,7 @@ import com.example.myapplication.ui.auth.LoginScreen
 import com.example.myapplication.ui.home.HomeScreen
 import com.example.myapplication.ui.splash.SplashScreen
 import com.example.myapplication.ui.theme.CourtFinderTheme
-import com.example.myapplication.ui.theme.DarkSlateBackground
+import com.example.myapplication.ui.theme.LightBackground
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.CancellationException
 
@@ -96,10 +96,10 @@ class MainActivity : ComponentActivity() {
             }
         }
         setContent {
-            CourtFinderTheme {
+            CourtFinderTheme(darkTheme = false) {
                 Surface(
                     modifier = Modifier.fillMaxSize(),
-                    color = DarkSlateBackground
+                    color = LightBackground
                 ) {
                     CourtFinderApp(viewModel, startGoogleSignIn, ::openPrivacyPolicy, googleSignInConfigured)
                 }
@@ -129,10 +129,9 @@ fun CourtFinderApp(
 
     SideEffect {
         val window = (view.context as ComponentActivity).window
-        val useDarkSystemBarIcons = state.currentScreen == AppScreen.Splash
         WindowCompat.getInsetsController(window, view).apply {
-            isAppearanceLightStatusBars = useDarkSystemBarIcons
-            isAppearanceLightNavigationBars = useDarkSystemBarIcons
+            isAppearanceLightStatusBars = true
+            isAppearanceLightNavigationBars = true
         }
     }
 

@@ -82,7 +82,7 @@ class MockCourtFinderApi : CourtFinderApi {
     override suspend fun deleteAccount(): Result<Unit> = Result.success(Unit)
 
     override suspend fun searchCourts(query: String): Result<List<Court>> {
-        delay(800)
+        delay(600)
         val sampleCourts = listOf(
             Court(
                 id = "c1",
@@ -94,10 +94,10 @@ class MockCourtFinderApi : CourtFinderApi {
                 longitude = -122.4194,
                 pricePerHour = "$25/hr",
                 rating = 4.9,
-                availableTimeSlots = listOf("06:00 PM", "07:00 PM", "09:00 PM"),
+                availableTimeSlots = listOf("06:00 AM", "08:00 AM", "10:00 AM", "04:00 PM", "06:00 PM", "08:00 PM"),
                 aiMatchScore = 98,
                 isFavorite = true,
-                amenities = listOf("💡 LED Floodlights", "🚗 Free Parking", "🚿 Changing Rooms", "🎾 Racket Rental")
+                amenities = listOf("💡 LED Floodlights", "🚗 Free Parking", "🚿 Changing Rooms", "🎾 Racket Rental", "☕ Cafe Lounge")
             ),
             Court(
                 id = "c2",
@@ -109,10 +109,10 @@ class MockCourtFinderApi : CourtFinderApi {
                 longitude = -122.4094,
                 pricePerHour = "$18/hr",
                 rating = 4.7,
-                availableTimeSlots = listOf("05:30 PM", "08:00 PM"),
+                availableTimeSlots = listOf("07:00 AM", "09:00 AM", "05:30 PM", "07:00 PM", "08:30 PM"),
                 aiMatchScore = 94,
                 isFavorite = false,
-                amenities = listOf("❄️ Air Conditioned", "👟 Shoe Rental", "💧 Hydration Station")
+                amenities = listOf("❄️ Air Conditioned", "👟 Shoe Rental", "💧 Hydration Station", "🚿 Lockers")
             ),
             Court(
                 id = "c3",
@@ -124,10 +124,10 @@ class MockCourtFinderApi : CourtFinderApi {
                 longitude = -122.4294,
                 pricePerHour = "$30/hr",
                 rating = 4.8,
-                availableTimeSlots = listOf("07:00 PM", "08:30 PM"),
+                availableTimeSlots = listOf("06:30 AM", "08:30 AM", "05:00 PM", "07:00 PM", "09:00 PM"),
                 aiMatchScore = 91,
                 isFavorite = false,
-                amenities = listOf("🔊 Sound System", "💡 Night Lights", "🚿 Lockers & Showers")
+                amenities = listOf("🔊 Sound System", "💡 Night Lights", "🚿 Lockers & Showers", "🚗 Parking")
             ),
             Court(
                 id = "c4",
@@ -139,10 +139,10 @@ class MockCourtFinderApi : CourtFinderApi {
                 longitude = -122.4394,
                 pricePerHour = "$35/hr",
                 rating = 4.9,
-                availableTimeSlots = listOf("06:00 PM", "07:30 PM"),
+                availableTimeSlots = listOf("06:00 AM", "08:00 AM", "04:30 PM", "06:00 PM", "07:30 PM", "09:00 PM"),
                 aiMatchScore = 89,
                 isFavorite = true,
-                amenities = listOf("☕ Cafe Lounge", "🎾 Glass Panoramic Courts", "🚗 Valet Parking")
+                amenities = listOf("☕ Cafe Lounge", "🎾 Panoramic Glass Courts", "🚗 Valet Parking", "🚿 Luxury Showers")
             ),
             Court(
                 id = "c5",
@@ -154,25 +154,100 @@ class MockCourtFinderApi : CourtFinderApi {
                 longitude = -122.3994,
                 pricePerHour = "$22/hr",
                 rating = 4.6,
-                availableTimeSlots = listOf("05:00 PM", "06:30 PM", "08:00 PM"),
+                availableTimeSlots = listOf("07:00 AM", "09:00 AM", "05:00 PM", "06:30 PM", "08:00 PM"),
                 aiMatchScore = 92,
-                amenities = listOf("Court Lighting", "Free Parking", "Water Station")
+                isFavorite = false,
+                amenities = listOf("💡 Court Lighting", "🚗 Free Parking", "💧 Water Station", "🏓 Paddle Rental")
+            ),
+            Court(
+                id = "c6",
+                name = "CourtSide Tennis Club",
+                sportType = "Tennis",
+                location = "Sunset Boulevard Sports Complex",
+                distanceKm = 2.1,
+                latitude = 37.7699,
+                longitude = -122.4467,
+                pricePerHour = "$28/hr",
+                rating = 4.8,
+                availableTimeSlots = listOf("07:00 AM", "09:00 AM", "11:00 AM", "05:00 PM", "07:00 PM"),
+                aiMatchScore = 95,
+                isFavorite = false,
+                amenities = listOf("🎾 Clay & Hard Courts", "💡 Pro Lighting", "🚗 Free Parking", "🚿 Showers")
+            ),
+            Court(
+                id = "c7",
+                name = "ShuttleZone Badminton Center",
+                sportType = "Badminton",
+                location = "North Metro Sports Arena",
+                distanceKm = 3.8,
+                latitude = 37.7995,
+                longitude = -122.4150,
+                pricePerHour = "$20/hr",
+                rating = 4.9,
+                availableTimeSlots = listOf("06:00 AM", "08:00 AM", "06:00 PM", "07:30 PM", "09:00 PM"),
+                aiMatchScore = 96,
+                isFavorite = false,
+                amenities = listOf("❄️ AC Indoor Stadium", "👟 Professional Synthetic Mats", "🥤 Pro Shop", "🚗 Parking")
+            ),
+            Court(
+                id = "c8",
+                name = "Skyline Basketball Court",
+                sportType = "Basketball",
+                location = "Harbor View Waterfront Park",
+                distanceKm = 1.5,
+                latitude = 37.7812,
+                longitude = -122.3930,
+                pricePerHour = "$26/hr",
+                rating = 4.7,
+                availableTimeSlots = listOf("07:00 AM", "09:00 AM", "04:00 PM", "06:00 PM", "08:00 PM"),
+                aiMatchScore = 93,
+                isFavorite = false,
+                amenities = listOf("🌊 Waterfront View", "💡 Night LED", "🚗 Ample Parking", "💧 Hydration Points")
+            ),
+            Court(
+                id = "c9",
+                name = "Dink & Volley Pickleball Hub",
+                sportType = "Pickleball",
+                location = "Silicon Valley Sports Arena",
+                distanceKm = 2.9,
+                latitude = 37.7610,
+                longitude = -122.4080,
+                pricePerHour = "$24/hr",
+                rating = 4.9,
+                availableTimeSlots = listOf("06:30 AM", "08:30 AM", "05:30 PM", "07:00 PM", "08:30 PM"),
+                aiMatchScore = 97,
+                isFavorite = true,
+                amenities = listOf("🏓 8 Tournament Courts", "💡 Broadcast Lighting", "☕ Player Lounge", "🚗 Free Parking")
+            ),
+            Court(
+                id = "c10",
+                name = "Elite Padel Club & Rooftop",
+                sportType = "Padel",
+                location = "Metropolitan Sky Plaza",
+                distanceKm = 4.2,
+                latitude = 37.7880,
+                longitude = -122.4010,
+                pricePerHour = "$40/hr",
+                rating = 5.0,
+                availableTimeSlots = listOf("07:00 AM", "09:00 AM", "05:00 PM", "07:00 PM", "09:00 PM"),
+                aiMatchScore = 99,
+                isFavorite = false,
+                amenities = listOf("🌇 Rooftop View", "🎾 World Padel Tour Turf", "🍸 Sports Bar & Lounge", "🚗 Valet")
             )
         )
 
-        // Filter based on query if relevant
-        val filtered = if (query.contains("Tennis", ignoreCase = true)) {
-            sampleCourts.filter { it.sportType == "Tennis" }
-        } else if (query.contains("Badminton", ignoreCase = true)) {
-            sampleCourts.filter { it.sportType == "Badminton" }
-        } else if (query.contains("Basketball", ignoreCase = true)) {
-            sampleCourts.filter { it.sportType == "Basketball" }
-        } else if (query.contains("Padel", ignoreCase = true)) {
-            sampleCourts.filter { it.sportType == "Padel" }
-        } else if (query.contains("Pickleball", ignoreCase = true)) {
-            sampleCourts.filter { it.sportType == "Pickleball" }
-        } else {
-            sampleCourts
+        val filtered = when {
+            query.contains("Tennis", ignoreCase = true) -> sampleCourts.filter { it.sportType == "Tennis" }
+            query.contains("Badminton", ignoreCase = true) -> sampleCourts.filter { it.sportType == "Badminton" }
+            query.contains("Basketball", ignoreCase = true) -> sampleCourts.filter { it.sportType == "Basketball" }
+            query.contains("Padel", ignoreCase = true) -> sampleCourts.filter { it.sportType == "Padel" }
+            query.contains("Pickleball", ignoreCase = true) -> sampleCourts.filter { it.sportType == "Pickleball" }
+            query.isNotBlank() -> sampleCourts.filter {
+                it.name.contains(query, ignoreCase = true) ||
+                it.location.contains(query, ignoreCase = true) ||
+                it.sportType.contains(query, ignoreCase = true)
+            }
+            else -> sampleCourts
         }
 
         return Result.success(filtered)

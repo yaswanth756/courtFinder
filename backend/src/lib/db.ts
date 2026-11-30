@@ -17,11 +17,11 @@ export const DEMO_COURTS: CourtDto[] = [
     longitude: -122.4194,
     pricePerHour: '$25/hr',
     rating: 4.9,
-    availableTimeSlots: ['06:00 PM', '07:00 PM', '09:00 PM'],
+    availableTimeSlots: ['06:00 AM', '08:00 AM', '10:00 AM', '04:00 PM', '06:00 PM', '08:00 PM'],
     aiMatchScore: 98,
     isFavorite: false,
     hasAlertSet: false,
-    amenities: ['LED Floodlights', 'Free Parking', 'Changing Rooms', 'Racket Rental'],
+    amenities: ['💡 LED Floodlights', '🚗 Free Parking', '🚿 Changing Rooms', '🎾 Racket Rental', '☕ Cafe Lounge'],
   },
   {
     id: 'c2',
@@ -33,11 +33,11 @@ export const DEMO_COURTS: CourtDto[] = [
     longitude: -122.4094,
     pricePerHour: '$18/hr',
     rating: 4.7,
-    availableTimeSlots: ['05:30 PM', '08:00 PM'],
+    availableTimeSlots: ['07:00 AM', '09:00 AM', '05:30 PM', '07:00 PM', '08:30 PM'],
     aiMatchScore: 94,
     isFavorite: false,
     hasAlertSet: false,
-    amenities: ['Air Conditioned', 'Shoe Rental', 'Hydration Station'],
+    amenities: ['❄️ Air Conditioned', '👟 Shoe Rental', '💧 Hydration Station', '🚿 Lockers'],
   },
   {
     id: 'c3',
@@ -49,11 +49,11 @@ export const DEMO_COURTS: CourtDto[] = [
     longitude: -122.4294,
     pricePerHour: '$30/hr',
     rating: 4.8,
-    availableTimeSlots: ['07:00 PM', '08:30 PM'],
+    availableTimeSlots: ['06:30 AM', '08:30 AM', '05:00 PM', '07:00 PM', '09:00 PM'],
     aiMatchScore: 91,
     isFavorite: false,
     hasAlertSet: false,
-    amenities: ['Sound System', 'Night Lights', 'Lockers & Showers'],
+    amenities: ['🔊 Sound System', '💡 Night Lights', '🚿 Lockers & Showers', '🚗 Parking'],
   },
   {
     id: 'c4',
@@ -65,11 +65,11 @@ export const DEMO_COURTS: CourtDto[] = [
     longitude: -122.4394,
     pricePerHour: '$35/hr',
     rating: 4.9,
-    availableTimeSlots: ['06:00 PM', '07:30 PM'],
+    availableTimeSlots: ['06:00 AM', '08:00 AM', '04:30 PM', '06:00 PM', '07:30 PM', '09:00 PM'],
     aiMatchScore: 89,
     isFavorite: false,
     hasAlertSet: false,
-    amenities: ['Cafe Lounge', 'Glass Panoramic Courts', 'Valet Parking'],
+    amenities: ['☕ Cafe Lounge', '🎾 Panoramic Glass Courts', '🚗 Valet Parking', '🚿 Luxury Showers'],
   },
   {
     id: 'c5',
@@ -81,11 +81,91 @@ export const DEMO_COURTS: CourtDto[] = [
     longitude: -122.3994,
     pricePerHour: '$22/hr',
     rating: 4.6,
-    availableTimeSlots: ['05:00 PM', '06:30 PM', '08:00 PM'],
+    availableTimeSlots: ['07:00 AM', '09:00 AM', '05:00 PM', '06:30 PM', '08:00 PM'],
     aiMatchScore: 92,
     isFavorite: false,
     hasAlertSet: false,
-    amenities: ['Court Lighting', 'Free Parking', 'Water Station'],
+    amenities: ['💡 Court Lighting', '🚗 Free Parking', '💧 Water Station', '🏓 Paddle Rental'],
+  },
+  {
+    id: 'c6',
+    name: 'CourtSide Tennis Club',
+    sportType: 'Tennis',
+    location: 'Sunset Boulevard Sports Complex',
+    distanceKm: 2.1,
+    latitude: 37.7699,
+    longitude: -122.4467,
+    pricePerHour: '$28/hr',
+    rating: 4.8,
+    availableTimeSlots: ['07:00 AM', '09:00 AM', '11:00 AM', '05:00 PM', '07:00 PM'],
+    aiMatchScore: 95,
+    isFavorite: false,
+    hasAlertSet: false,
+    amenities: ['🎾 Clay & Hard Courts', '💡 Pro Lighting', '🚗 Free Parking', '🚿 Showers'],
+  },
+  {
+    id: 'c7',
+    name: 'ShuttleZone Badminton Center',
+    sportType: 'Badminton',
+    location: 'North Metro Sports Arena',
+    distanceKm: 3.8,
+    latitude: 37.7995,
+    longitude: -122.4150,
+    pricePerHour: '$20/hr',
+    rating: 4.9,
+    availableTimeSlots: ['06:00 AM', '08:00 AM', '06:00 PM', '07:30 PM', '09:00 PM'],
+    aiMatchScore: 96,
+    isFavorite: false,
+    hasAlertSet: false,
+    amenities: ['❄️ AC Indoor Stadium', '👟 Professional Synthetic Mats', '🥤 Pro Shop', '🚗 Parking'],
+  },
+  {
+    id: 'c8',
+    name: 'Skyline Basketball Court',
+    sportType: 'Basketball',
+    location: 'Harbor View Waterfront Park',
+    distanceKm: 1.5,
+    latitude: 37.7812,
+    longitude: -122.3930,
+    pricePerHour: '$26/hr',
+    rating: 4.7,
+    availableTimeSlots: ['07:00 AM', '09:00 AM', '04:00 PM', '06:00 PM', '08:00 PM'],
+    aiMatchScore: 93,
+    isFavorite: false,
+    hasAlertSet: false,
+    amenities: ['🌊 Waterfront View', '💡 Night LED', '🚗 Ample Parking', '💧 Hydration Points'],
+  },
+  {
+    id: 'c9',
+    name: 'Dink & Volley Pickleball Hub',
+    sportType: 'Pickleball',
+    location: 'Silicon Valley Sports Arena',
+    distanceKm: 2.9,
+    latitude: 37.7610,
+    longitude: -122.4080,
+    pricePerHour: '$24/hr',
+    rating: 4.9,
+    availableTimeSlots: ['06:30 AM', '08:30 AM', '05:30 PM', '07:00 PM', '08:30 PM'],
+    aiMatchScore: 97,
+    isFavorite: false,
+    hasAlertSet: false,
+    amenities: ['🏓 8 Tournament Courts', '💡 Broadcast Lighting', '☕ Player Lounge', '🚗 Free Parking'],
+  },
+  {
+    id: 'c10',
+    name: 'Elite Padel Club & Rooftop',
+    sportType: 'Padel',
+    location: 'Metropolitan Sky Plaza',
+    distanceKm: 4.2,
+    latitude: 37.7880,
+    longitude: -122.4010,
+    pricePerHour: '$40/hr',
+    rating: 5.0,
+    availableTimeSlots: ['07:00 AM', '09:00 AM', '05:00 PM', '07:00 PM', '09:00 PM'],
+    aiMatchScore: 99,
+    isFavorite: false,
+    hasAlertSet: false,
+    amenities: ['🌇 Rooftop View', '🎾 World Padel Tour Turf', '🍸 Sports Bar & Lounge', '🚗 Valet'],
   },
 ];
 
@@ -155,30 +235,38 @@ export async function ensureDatabase(): Promise<void> {
     );
   `);
 
-  // Seed courts if table is empty
-  const countRes = await db.query('SELECT COUNT(*) FROM courts');
-  if (parseInt(countRes.rows[0].count, 10) === 0) {
-    for (const c of DEMO_COURTS) {
-      await db.query(
-        `INSERT INTO courts (id, name, sport_type, location, distance_km, latitude, longitude, price_per_hour, rating, time_slots, ai_match_score, amenities)
-         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
-         ON CONFLICT (id) DO NOTHING`,
-        [
-          c.id,
-          c.name,
-          c.sportType,
-          c.location,
-          c.distanceKm,
-          c.latitude,
-          c.longitude,
-          c.pricePerHour,
-          c.rating,
-          JSON.stringify(c.availableTimeSlots),
-          c.aiMatchScore,
-          JSON.stringify(c.amenities),
-        ]
-      );
-    }
+  // Seed courts
+  for (const c of DEMO_COURTS) {
+    await db.query(
+      `INSERT INTO courts (id, name, sport_type, location, distance_km, latitude, longitude, price_per_hour, rating, time_slots, ai_match_score, amenities)
+       VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)
+       ON CONFLICT (id) DO UPDATE SET
+         name = EXCLUDED.name,
+         sport_type = EXCLUDED.sport_type,
+         location = EXCLUDED.location,
+         distance_km = EXCLUDED.distance_km,
+         latitude = EXCLUDED.latitude,
+         longitude = EXCLUDED.longitude,
+         price_per_hour = EXCLUDED.price_per_hour,
+         rating = EXCLUDED.rating,
+         time_slots = EXCLUDED.time_slots,
+         ai_match_score = EXCLUDED.ai_match_score,
+         amenities = EXCLUDED.amenities`,
+      [
+        c.id,
+        c.name,
+        c.sportType,
+        c.location,
+        c.distanceKm,
+        c.latitude,
+        c.longitude,
+        c.pricePerHour,
+        c.rating,
+        JSON.stringify(c.availableTimeSlots),
+        c.aiMatchScore,
+        JSON.stringify(c.amenities),
+      ]
+    );
   }
 
   initialized = true;
